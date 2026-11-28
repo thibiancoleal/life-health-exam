@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thibiancoleal.github.io/life-health-exam/sitemap.xml
